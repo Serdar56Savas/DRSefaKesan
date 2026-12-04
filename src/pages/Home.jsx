@@ -1050,14 +1050,14 @@ export default function Home() {
             <div className="w-full h-full min-h-[300px] bg-white border border-gray-100 rounded-sm overflow-hidden shadow-xl relative group">
               <iframe
                 title="Klinik Haritası"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.647295301221!2d28.9010918!3d41.0329718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cabaf4a295f5c7%3A0x76355b3144e7785a!2sTerazidere%2C%2060.%20Y%C4%B1l%20Cd.%20No%3A3%2C%2034035%20Bayrampa%C5%9Fa%2F%C4%B0stanbul!5e0!3m2!1str!2str!4v1783589539406!5m2!1str!2str"
-                width="600"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.368281178008!2d30.354196599999995!3d40.775917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x409df89ee1c81351%3A0xcceee46164925ece!2s%C3%96zel%20Adat%C4%B1p%20Hastanesi!5e0!3m2!1str!2str!4v1796366144291!5m2!1str!2str"
+                width="100%"
                 height="450"
                 style={{ border: 0 }}
-                allowFullScreen={true}
+                allowFullScreen
                 loading="lazy"
                 referrerPolicy="strict-origin-when-cross-origin"
-              ></iframe>
+              />
             </div>
           </div>
         </div>
